@@ -6,7 +6,7 @@ const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
 const selectedDay = ref("Monday")
 
 const timetable = {
-  Monday: ["UI", "BREAK", "DJF", "LUNCH", "MATH", "BREAK", "GD", ""],
+  Monday: ["UI", "BREAK", "DJF", "LUNCH", " ADVANCED MATH", "BREAK", "GD", ""],
   Tuesday: ["DJF", "BREAK", "DJF Pract", "LUNCH", "CL", "BREAK", "VC Pract", ""],
   Wednesday: ["VC", "BREAK", "DGV", "LUNCH", "FREETIME", "BREAK", "MATH", ""],
   Thursday: ["UI/UX", "BREAK", "DJF", "LUNCH", "PHY", "BREAK", "DJF Pract", ""],
